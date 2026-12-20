@@ -381,6 +381,7 @@ Tools and resources to help you build, design, and win hackathons! 🏆
 
 ### Event Documentation & Collaboration
 - **[Coda](https://coda.io/)** - Document tool for project tracking and event organization
+- **[Founder Meetup Kit](https://github.com/unicorn-embassy/founder-meetup-kit)** - Free kit for pitch nights: Excel planner, run sheet, printable judge cards and an offline score sheet with a pitch timer
 - **[HackMD](https://hackmd.io/)** - Real-time markdown collaboration for documentation
 - **[Notion](https://www.notion.so/)** - Comprehensive workspace for organizing event information
 
